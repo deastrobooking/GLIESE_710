@@ -7,7 +7,7 @@
 
 GLIESE 710 is a polyphonic C++20 / JUCE 8 synthesizer plugin. Its original center is the **3D Function Oscillator**, where a scan path moves through a mathematical field instead of reading a normal waveform. The current engine expands that idea into a two-page, mix-and-match oscillator system with independent wavetable, granular, wave-terrain, virtual analog, Karplus-Strong, and dual FM engines.
 
-The design goal is direct: every oscillator page should feel playable and modular without the controls leaking across pages. Page 1 and Page 2 can each host a full FM engine, or each page can host four oscillator slots for up to eight independent non-FM oscillators.
+
 
 ---
 
